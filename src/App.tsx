@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Hero from './components/Hero';
 import About from './components/About';
 import MenuPreview from './components/MenuPreview';
@@ -34,6 +35,7 @@ function App() {
         <Reviews />
       </main>
       <Footer />
+      <Analytics />
     </div>
   );
 }
